@@ -11,15 +11,14 @@ I enjoy experimenting with code and turning ideas into small games, programming 
 
 ## Languages and tools I've explored
 
-Python · Go · C · C++ · C# · TypeScript · JavaScript · Lua · Assembly
+Python · Go · C · C++ · C# · TypeScript · JavaScript · Lua
 
 ## A few projects
 
 - [NEW-LG_FR](https://github.com/scratcheurs25/NEW-LG_FR) — a French-language programming language with a compiler
-- [Scrake](https://github.com/scratcheurs25/Scrake) — an arcade game project with modding and multiplayer tools
 - [DLS-LS_MAX-CPU](https://github.com/scratcheurs25/DLS-LS_MAX-CPU) — a custom CPU built in a digital logic simulator
 - [8-bit computer gates and binary](https://github.com/scratcheurs25/8-bit-computer-gates-and-binery) — experiments with binary and logic gates
-- [BrainF*ck interpreter in LG-SM](https://github.com/scratcheurs25/BrainF-ck-interpreter-in-LG-SM) — an interpreter project
+- [BrainF*ck interpreter in LG-SM](https://github.com/scratcheurs25/BrainF-ck-interpreter-in-LG-SM) — an interpreter project written in my own language
 
 ## What I'm curious about
 
