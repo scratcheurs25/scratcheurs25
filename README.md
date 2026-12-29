@@ -11,7 +11,7 @@ I enjoy experimenting with code and turning ideas into small games, programming 
 
 ## Languages and tools I've explored
 
-Python · Go · C · C++ · C# · TypeScript · JavaScript · Lua · Java
+Python · Go · C · C++ · C# · TypeScript · JavaScript · Lua · Java · rust
 
 ## A few projects
 
