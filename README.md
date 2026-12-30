@@ -28,9 +28,9 @@ Mon langage préféré est le ![Go](https://img.shields.io/badge/Go-00ADD8?style
 ## Projets sélectionnés
 
 - [NEW-LG_FR](https://github.com/scratcheurs25/NEW-LG_FR) — deux langages de programmation français, avec leurs compilateurs et exemples.
-- [DLS-LS_MAX-CPU](https://github.com/scratcheurs25/DLS-LS_MAX-CPU) — CPU personnalisé conçu dans un simulateur de logique numérique.
+- [DLS-LS_MAX-CPU](https://github.com/scratcheurs25/DLS-LS_MAX-CPU) — CPU personnalisé conçu dans digital logic sim de sebastian lague.
 - [chess-to-learn-rust](https://github.com/scratcheurs25/chess-to-learn-rust) — jeu d'échecs en terminal que je code pour apprendre Rust.
-- [8-bit computer gates and binary](https://github.com/scratcheurs25/8-bit-computer-gates-and-binery) — expériences sur les portes logiques et les systèmes binaires.
+- [8-bit computer gates and binary](https://github.com/scratcheurs25/8-bit-computer-gates-and-binery) — expériences sur les portes logiques et les systèmes binaires en forme d'extension et de code pour microbit makeCode.
 - [BrainF*ck interpreter in LG-SM](https://github.com/scratcheurs25/BrainF-ck-interpreter-in-LG-SM) — interpréteur Brainfuck écrit dans mon propre langage LG-SM.
 
 ## Centres d'intérêt
