@@ -1,29 +1,40 @@
-# Hi, I'm scratcheurs25 👋
+# Salut, je suis scratcheurs25 👋
 
-I enjoy experimenting with code and turning ideas into small games, programming languages, and low-level computer projects.
+Je développe des petits projets autour des langages de programmation, des jeux, du matériel simulé et des concepts proches du fonctionnement des ordinateurs.
 
-## What I like coding
+## Ce que j'aime construire
 
-- **Programming languages:** interpreters, compilers, and unusual languages
-- **Games:** game experiments, and modding
-- **Computer internals:** logic gates, CPUs, and low-level programming
-- **Creative coding:** trying ideas across different languages and platforms
+- **Langages de programmation** : interpréteurs, compilateurs et langages expérimentaux
+- **Jeux** : moteurs, prototypes, moddabilité et outils
+- **Informatique bas niveau** : portes logiques, CPU, assembleurs et émulateurs
+- **Programmation créative** : expérimenter dans plusieurs langages et environnements
 
-## Languages and tools I've explored
+## Langages explorés
 
-Python · Go · C · C++ · C# · TypeScript · JavaScript · Lua · Java · rust
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=csharp&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat&logo=lua&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+## Langage Préferé
+Mon langage préféré est le ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 
-## A few projects
 
-- [NEW-LG_FR](https://github.com/scratcheurs25/NEW-LG_FR) — two French-languages programmings languages with each one a compiler (one is compiled to go , the other to the first) 
-- [DLS-LS_MAX-CPU](https://github.com/scratcheurs25/DLS-LS_MAX-CPU) — a custom CPU built in a digital logic simulator and a assembler
-- [8-bit computer gates and binary](https://github.com/scratcheurs25/8-bit-computer-gates-and-binery) — experiments with binary and logic gates , on a microbit extension
-- [BrainF*ck interpreter in LG-SM](https://github.com/scratcheurs25/BrainF-ck-interpreter-in-LG-SM) — an interpreter project written in my own language
+## Projets sélectionnés
 
-## What I'm curious about
+- [NEW-LG_FR](https://github.com/scratcheurs25/NEW-LG_FR) — deux langages de programmation français, avec leurs compilateurs et exemples.
+- [DLS-LS_MAX-CPU](https://github.com/scratcheurs25/DLS-LS_MAX-CPU) — CPU personnalisé conçu dans un simulateur de logique numérique.
+- [chess-to-learn-rust](https://github.com/scratcheurs25/chess-to-learn-rust) — jeu d'échecs en terminal que je code pour apprendre Rust.
+- [8-bit computer gates and binary](https://github.com/scratcheurs25/8-bit-computer-gates-and-binery) — expériences sur les portes logiques et les systèmes binaires.
+- [BrainF*ck interpreter in LG-SM](https://github.com/scratcheurs25/BrainF-ck-interpreter-in-LG-SM) — interpréteur Brainfuck écrit dans mon propre langage LG-SM.
 
-I like exploring how programming languages are made, game engines such as [Godot](https://github.com/godotengine/godot), and projects that bring code to unusual places—from [Scratch compilation](https://github.com/aspizu/goboscript) to esoteric languages.
+## Centres d'intérêt
 
----
+Comprendre comment les langages et les ordinateurs sont construits,experimenter avec different langague.
 
-Most of my projects are experiments and works in progress. Feel free to explore them!
+La plupart de mes projets sont des expériences ou des travaux en cours. N'hésitez pas à les parcourir !
